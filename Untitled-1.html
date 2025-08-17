@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ช่องทางการติดต่อ</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <!-- โหลดไอคอนจาก Font Awesome -->
+  <script src="https://kit.fontawesome.com/2d3b7b0d4b.js" crossorigin="anonymous"></script>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #ffb6e9, #ff87c5, #ff5ca5);
+    }
+
+    h1 {
+      color: #fff;
+      margin-bottom: 30px;
+      text-shadow: 0 3px 10px rgba(0,0,0,0.2);
+      z-index: 2;
+    }
+
+    .link-container {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      width: 90%;
+      max-width: 350px;
+      z-index: 2;
+    }
+
+    .link-container a, .link-container .gmail {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 15px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.1rem;
+      color: #fff;
+      border-radius: 12px;
+      transition: all 0.3s ease;
+    }
+
+    .link-container a:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+    }
+
+    .facebook { background: #1877F2; }
+    .line { background: #06C755; }
+    .instagram { background: linear-gradient(45deg, #F58529, #DD2A7B, #8134AF, #515BD4); }
+    .gmail { background: #EA4335; cursor: default; }
+    .phone { background: #25D366; }
+
+    /* เอฟเฟกต์แสงฟ้ากระจาย */
+    .glow {
+      position: absolute;
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, rgba(0,180,255,0.35) 0%, transparent 70%);
+      filter: blur(80px);
+      border-radius: 50%;
+      animation: float 8s ease-in-out infinite alternate;
+      z-index: 1;
+    }
+
+    .glow:nth-child(1) { top: -120px; left: -100px; }
+    .glow:nth-child(2) { bottom: -150px; right: -100px; animation-delay: 3s; }
+
+    /* เพิ่มแสงสีน้ำเงิน */
+    .blue-light {
+      position: absolute;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(0,90,255,0.45) 0%, transparent 75%);
+      filter: blur(100px);
+      border-radius: 50%;
+      z-index: 0;
+      animation: pulse 6s ease-in-out infinite alternate;
+    }
+
+    .blue-light:nth-child(3) { top: 20%; left: 30%; }
+    .blue-light:nth-child(4) { bottom: 15%; right: 25%; animation-delay: 2s; }
+
+    @keyframes float {
+      from { transform: translateY(0px) translateX(0px); }
+      to { transform: translateY(40px) translateX(30px); }
+    }
+
+    @keyframes pulse {
+      from { transform: scale(1); opacity: 0.6; }
+      to { transform: scale(1.2); opacity: 0.9; }
+    }
+  </style>
+</head>
+<body>
+  <!-- แสงฟ้าและน้ำเงิน -->
+  <div class="glow"></div>
+  <div class="glow"></div>
+  <div class="blue-light"></div>
+  <div class="blue-light"></div>
+
+  <h1>Contact Me</h1>
+  <div class="link-container">
+    <a class="facebook" href="https://www.facebook.com/pariyakorn.srikaen" target="_blank">
+      <i class="fab fa-facebook-f"></i> Facebook
+    </a>
+    <a class="line" href="https://line.me/ti/p/52jLaVfww2" target="_blank">
+      <i class="fab fa-line"></i> Line
+    </a>
+    <a class="instagram" href="https://www.instagram.com/g0t_uwu/" target="_blank">
+      <i class="fab fa-instagram"></i> Instagram
+    </a>
+    <div class="gmail">
+      <i class="fas fa-envelope"></i> priyakrsrikaen@gmail.com
+    </div>
+    <a class="phone" href="tel:0622176700">
+      <i class="fas fa-phone"></i> 062-217-6700
+    </a>
+  </div>
+</body>
+</html>
